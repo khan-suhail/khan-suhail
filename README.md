@@ -2,7 +2,7 @@
 
 **Cloud and Data Platform Architect** | Azure, AWS, Databricks | Pune and Dubai
 
-I design and run cloud and data platforms for enterprise teams. 13+ years across infrastructure, DevOps and lakehouse architecture. Currently on the Unified Data Platform (UDP) team at bp, after consulting work at KPMG.
+I design and run cloud and data platforms for enterprise teams. 13+ years across infrastructure, DevOps and lakehouse architecture. Currently on the Unified Data Platform (UDP) team at, consulting work at KPMG.
 
 ### What I work on
 
